@@ -115,6 +115,15 @@ public static class RegistryHelper
     /// </summary>
     public static void CheckAndAddEaAppRegistryKey()
     {
+        
+        /*
+         * 这样可以解决F1 23等游戏不安装EA Desktop/Origin并且注册表ClientPath路径没有程序则没办法启动的问题
+         * 还能顺便解决TTF2等游戏启动的时候会弹出EA App的问题
+         * 使用sdiagnhost能避免cmdkey弹个不停的问题
+         * 千万不能为空，否则老一点有检测的游戏都会无法启动
+         * 2026-12-13更新，改为指向程序内释放的官方EADesktop.exe，战地1和战地5现在启动会校验EADesktop.exe
+         */
+        
         try
         {
             using var localMachine = Registry.LocalMachine;
