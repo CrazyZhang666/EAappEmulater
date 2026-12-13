@@ -208,9 +208,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">プロセスの終了中に異常が発生しました {0} {1}</sys:String>
 
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">埋め込みリソースが見つかりません {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">公式 EA Desktop を {0} に展開しました</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">公式 EA Desktop の {0} への展開に失敗しました：{1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">公式 EA Desktop {0} のクリーンアップに失敗しました：{1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">レジストリの読み取り中に異常が発生しました {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">レジストリの書き込み中に異常が発生しました {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">ClientPath の更新に失敗しました：{0}</sys:String>
 
 
     <!--Core/Ready.cs-->

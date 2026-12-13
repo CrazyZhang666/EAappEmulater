@@ -95,6 +95,9 @@ public partial class App : Application
 
         //////////////////////////////////////////////////////
 
+        // 释放内嵌的官方EADesktop.exe到当前用户本地目录。
+        EADesktopHelper.Initialize();
+
         LoggerHelper.Info(I18nHelper.I18n._("App.WebView2EnvCheck"));
         if (!CoreUtil.CheckWebView2Env())
         {
