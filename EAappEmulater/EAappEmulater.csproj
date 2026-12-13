@@ -72,6 +72,7 @@
         <EmbeddedResource Include="Assets\Files\Battlelog\ping.json" />
         <EmbeddedResource Include="Assets\Files\Battlelog\status.json" />
         <EmbeddedResource Include="Assets\Files\Exec\OriginDebug.exe" />
+        <EmbeddedResource Include="Assets\Files\Exec\EADesktop.exe" LogicalName="EAappEmulater.EADesktop.exe" />
         <EmbeddedResource Include="Assets\Files\LSX\BFH\00.xml" />
         <EmbeddedResource Include="Assets\Files\LSX\BFH\01.xml" />
         <EmbeddedResource Include="Assets\Files\LSX\BFH\02.xml" />

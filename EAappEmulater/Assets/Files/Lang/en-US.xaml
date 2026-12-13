@@ -208,9 +208,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">Error closing process {0} {1}</sys:String>
 
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">Embedded resource not found {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">Official EA Desktop extracted to {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">Failed to extract official EA Desktop to {0}: {1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">Failed to clean up official EA Desktop {0}: {1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">Error reading registry {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">Error writing registry {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">Failed to update ClientPath: {0}</sys:String>
 
     
     <!--Core/Ready.cs-->

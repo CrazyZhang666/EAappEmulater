@@ -186,9 +186,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessErrorNotFound">Prozess nicht gefunden {0}.exe</sys:String>
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">Fehler beim Beenden des Prozesses {0} {1}</sys:String>
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">Eingebettete Ressource nicht gefunden {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">Offizieller EA Desktop wurde nach {0} entpackt</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">Offizieller EA Desktop konnte nicht nach {0} entpackt werden: {1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">Offizieller EA Desktop {0} konnte nicht bereinigt werden: {1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">Fehler beim Lesen der Registrierung {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">Fehler beim Schreiben in die Registrierung {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">ClientPath konnte nicht aktualisiert werden: {0}</sys:String>
 
     <!--Core/Ready.cs-->
     <sys:String x:Key="Core.Ready.StartProcess">Dienstprozess wird gestartet...</sys:String>

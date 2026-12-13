@@ -208,9 +208,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">关闭进程异常 {0} {1}</sys:String>
 
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">找不到内嵌资源 {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">已释放官方 EA Desktop 到 {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">释放官方 EA Desktop 到 {0} 失败：{1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">清理官方 EA Desktop {0} 失败：{1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">读取注册表异常 {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">写入注册表异常 {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">更新 ClientPath 失败：{0}</sys:String>
 
 
     <!--Core/Ready.cs-->

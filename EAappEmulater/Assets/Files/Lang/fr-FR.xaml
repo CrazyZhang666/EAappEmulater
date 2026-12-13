@@ -205,9 +205,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">Erreur lors de la fermeture du processus {0} {1}</sys:String>
 
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">Ressource incorporée introuvable {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">EA Desktop officiel extrait vers {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">Échec de l’extraction de EA Desktop officiel vers {0} : {1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">Échec du nettoyage de EA Desktop officiel {0} : {1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">Erreur de lecture du registre {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">Erreur d'écriture dans le registre {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">Échec de la mise à jour de ClientPath : {0}</sys:String>
 
 
     <!--Core/Ready.cs-->
