@@ -1,4 +1,4 @@
-﻿﻿using EAappEmulater.Helper;
+﻿using EAappEmulater.Helper;
 using EAappEmulater.Utils;
 using EAappEmulater.Windows;
 
@@ -94,6 +94,8 @@ public partial class App : Application
         }
 
         //////////////////////////////////////////////////////
+
+        EADesktopHelper.Initialize();
 
         LoggerHelper.Info(I18nHelper.I18n._("App.WebView2EnvCheck"));
         if (!CoreUtil.CheckWebView2Env())

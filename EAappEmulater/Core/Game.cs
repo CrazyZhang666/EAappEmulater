@@ -192,6 +192,7 @@ public static class Game
                 // 启动参数
                 startInfo.Arguments = string.Concat(webArgs, " ", gameInfo.Args).Trim();
             }
+            RegistryHelper.SetOriginClientPathForGame(gameInfo);
             string serializedData = $"{startInfo.FileName};{startInfo.WorkingDirectory};{startInfo.Arguments};{Account.OriginPCToken};{Account.PlayerName};{EaCrypto.GetRTPHandshakeCode()};{gameInfo.ContentId};{RegistryHelper.GetLocaleByContentId(gameInfo.ContentId)}";
 
             // 启动程序

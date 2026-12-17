@@ -208,9 +208,16 @@
     <sys:String x:Key="Helper.ProcessHelper.CloseProcessError">Ошибка закрытия процесса {0} {1}</sys:String>
 
 
+    <!--Helper/EADesktopHelper.cs-->
+    <sys:String x:Key="Helper.EADesktopHelper.ResourceNotFound">Встроенный ресурс не найден {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractSuccess">Официальный EA Desktop распакован в {0}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.ExtractError">Не удалось распаковать официальный EA Desktop в {0}: {1}</sys:String>
+    <sys:String x:Key="Helper.EADesktopHelper.CleanupError">Не удалось удалить официальный EA Desktop {0}: {1}</sys:String>
+
     <!--Helper/RegistryHelper.cs-->
     <sys:String x:Key="Helper.RegistryHelper.GetRegistryTargetVauleError">Ошибка чтения реестра {0} {1} {2}</sys:String>
     <sys:String x:Key="Helper.RegistryHelper.SetRegistryTargetVaule">Ошибка записи в реестр {0} {1} {2} {3}</sys:String>
+    <sys:String x:Key="Helper.RegistryHelper.UpdateClientPathError">Не удалось обновить ClientPath: {0}</sys:String>
 
 
     <!--Core/Ready.cs-->

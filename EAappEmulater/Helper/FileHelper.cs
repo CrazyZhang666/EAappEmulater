@@ -131,7 +131,11 @@ public static class FileHelper
     {
         try
         {
-            string xmlFilePath = RegistryHelper.GetInstallDirByContentId(contentID) + "__Installer\\installerdata.xml";
+            string installDir = RegistryHelper.GetInstallDirByContentId(contentID);
+            if (string.IsNullOrWhiteSpace(installDir))
+                return "1.0.0.0";
+
+            string xmlFilePath = Path.Combine(installDir, "__Installer", "installerdata.xml");
             XmlDocument doc = new XmlDocument();
             doc.Load(xmlFilePath);
             XmlNode gameVersionNode = doc.SelectSingleNode("//gameVersion");
