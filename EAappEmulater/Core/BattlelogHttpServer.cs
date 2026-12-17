@@ -143,7 +143,7 @@ public static class BattlelogHttpServer
                                         // Pipe 管道服务 无游戏状态
                                         WriteOutputStream(context, 502, false, "null");
                                     }
-                                    else if (_bf3PipeServer.GameState != null && ProcessHelper.IsAppRun("bf3") || ProcessHelper.IsAppRun("bf3debug"))
+                                    else if (_bf3PipeServer.GameState != null && (ProcessHelper.IsAppRun("bf3") || ProcessHelper.IsAppRun("bf3debug")))
                                     {
                                         // Pipe 管道服务 有游戏状态，bf3.exe 或 bf3debug.exe 已运行
                                         var newState = _bf3PipeServer.GameState.Replace(" : S", "\tS").Replace(" ", "\t").Replace(":\tERR", "\tERR");
@@ -151,7 +151,7 @@ public static class BattlelogHttpServer
 
                                         _isBf3BattlelogGameStart = true;
                                     }
-                                    else if (!ProcessHelper.IsAppRun("bf3") || !ProcessHelper.IsAppRun("bf3debug") && _isBf3BattlelogGameStart == true)
+                                    else if (!ProcessHelper.IsAppRun("bf3") && !ProcessHelper.IsAppRun("bf3debug") && _isBf3BattlelogGameStart)
                                     {
                                         // bf3.exe 或 bf3debug.exe 未运行，Battlelog Game 已启动
                                         WriteOutputStream(context, 200, true, "VENICE-GAME\tStateChanged\tGAMEISGONE");
@@ -168,14 +168,14 @@ public static class BattlelogHttpServer
                                     {
                                         WriteOutputStream(context, 502, false, "null");
                                     }
-                                    else if (_bf4PipeServer.GameState != null && ProcessHelper.IsAppRun("bf4") || ProcessHelper.IsAppRun("bf4debug"))
+                                    else if (_bf4PipeServer.GameState != null && (ProcessHelper.IsAppRun("bf4") || ProcessHelper.IsAppRun("bf4debug")))
                                     {
                                         var newState = _bf4PipeServer.GameState.Replace(" : S", "\tS").Replace(" ", "\t").Replace(":\tERR", "\tERR");
                                         WriteOutputStream(context, 200, true, $"WARSAW-GAME\t{newState}");
 
                                         _isBf4BattlelogGameStart = true;
                                     }
-                                    else if (!ProcessHelper.IsAppRun("bf4") || !ProcessHelper.IsAppRun("bf4debug") && _isBf4BattlelogGameStart == true)
+                                    else if (!ProcessHelper.IsAppRun("bf4") && !ProcessHelper.IsAppRun("bf4debug") && _isBf4BattlelogGameStart)
                                     {
                                         WriteOutputStream(context, 200, true, "WARSAW-GAME\tStateChanged\tGAMEISGONE");
 
@@ -191,14 +191,14 @@ public static class BattlelogHttpServer
                                     {
                                         WriteOutputStream(context, 502, false, "null");
                                     }
-                                    else if (_bfHPipeServer.GameState != null && ProcessHelper.IsAppRun("bfh") || ProcessHelper.IsAppRun("bfhdebug"))
+                                    else if (_bfHPipeServer.GameState != null && (ProcessHelper.IsAppRun("bfh") || ProcessHelper.IsAppRun("bfhdebug")))
                                     {
                                         var newState = _bfHPipeServer.GameState.Replace(" : S", "\tS").Replace(" ", "\t").Replace(":\tERR", "\tERR");
                                         WriteOutputStream(context, 200, true, $"OMAHA-MAINLINE-GAME\t{newState}");
 
                                         _isBfHBattlelogGameStart = true;
                                     }
-                                    else if (!ProcessHelper.IsAppRun("bfh") || !ProcessHelper.IsAppRun("bfhdebug") && _isBfHBattlelogGameStart == true)
+                                    else if (!ProcessHelper.IsAppRun("bfh") && !ProcessHelper.IsAppRun("bfhdebug") && _isBfHBattlelogGameStart)
                                     {
                                         WriteOutputStream(context, 200, true, "OMAHA-MAINLINE-GAME\tStateChanged\tGAMEISGONE");
 

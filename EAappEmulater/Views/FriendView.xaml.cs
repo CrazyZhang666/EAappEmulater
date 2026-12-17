@@ -129,7 +129,7 @@ public partial class FriendView : UserControl
             var title = MiscUtil.GetRandomFriendTitle();
 
             friend.SetAttribute("RichPresence", title);
-            friend.SetAttribute("AvatarId", "##AvatarId##");
+            friend.SetAttribute("AvatarId", "");
             friend.SetAttribute("UserId", $"{friendInfo.UserId}");
             friend.SetAttribute("Group", "");
             friend.SetAttribute("Title", title);
@@ -173,7 +173,7 @@ public partial class FriendView : UserControl
             var title = MiscUtil.GetRandomFriendTitle();
 
             friend.SetAttribute("RichPresence", title);
-            friend.SetAttribute("AvatarId", "##AvatarId##");
+            friend.SetAttribute("AvatarId", "");
             friend.SetAttribute("UserId", $"{friendInfo.UserId}");
             friend.SetAttribute("Group", "");
             friend.SetAttribute("Title", title);
@@ -290,7 +290,7 @@ public partial class FriendView : UserControl
     /// </summary>
     private static async Task<string> DownloadAvatarByUserId(string UserId, string AvatarId, string AvatarUrl)
     {
-        string[] files = Directory.GetFiles(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Origin", "AvatarsCache"), $"{AvatarId}.*");
+        string[] files = Directory.GetFiles(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Origin", "AvatarsCache"), $"{UserId}.*");
         var savePath = string.Empty;
         if (files.Length > 0)
         {
